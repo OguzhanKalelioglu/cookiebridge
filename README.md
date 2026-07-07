@@ -2,6 +2,8 @@
 
 Browser cookie wrapper for CLI tools. Reads session cookies from Chrome/Firefox and passes them as environment variables to any command.
 
+![cookiebridge flow diagram](screenshot.png)
+
 ```
 cookiebridge <domain> -- <command> [args...]
 ```

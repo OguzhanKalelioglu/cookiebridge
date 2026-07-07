@@ -1,6 +1,5 @@
 cookiebridge
 *.exe
-screenshot.png
 demo_screenshot.py
 gen_screenshot.py
 post_content.txt
